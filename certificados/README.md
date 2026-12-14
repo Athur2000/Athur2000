@@ -53,8 +53,8 @@ Free non-formal education course focused on rhetoric, written persuasion and ora
 | SENAI | Letramento Digital | ✅ Completed |
 | Rocketseat | Learning Agility | ✅ Completed |
 | Udemy | Web Development | ✅ Completed |
-| Harvard University | Rhetoric: The Art of Written Persuasion and Oratory | 📚 Completed |
-| FIAP | Leadership Communication | 🚀 In Progress |
+| Harvard University | Rhetoric: The Art of Written Persuasion and Oratory | ✅ Completed |
+| FIAP | Leadership Communication | ✅ Completed |
 
 ---
 
