@@ -6,8 +6,7 @@ Welcome! This repository contains my certificates and completed courses.
 
 ## 🚀 In Progress
 
-- 📝 Leadership Communication
-- 🌐 C550s
+Bootcamp AWS - Cibersegurança
 
 ---
 
@@ -34,7 +33,7 @@ Welcome! This repository contains my certificates and completed courses.
 
 ### 📘 Fiap
 
-- [Leadership Communication](#./doc.pdf)
+- [Leadership Communication](./doc.pdf)
 
 ## 🎓 Additional Courses
 
