@@ -32,7 +32,9 @@ Welcome! This repository contains my certificates and completed courses.
 
 - [Rhetoric: The Art of Written Persuasion and Oratory – Harvard University](#additional-courses)
 
----
+### 📘 Fiap
+
+--- [Leadership Communication](#doc.pdf)
 
 ## 🎓 Additional Courses
 
