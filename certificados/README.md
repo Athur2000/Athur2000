@@ -34,7 +34,7 @@ Welcome! This repository contains my certificates and completed courses.
 
 ### 📘 Fiap
 
-- [Leadership Communication](#certificados/doc.pdf)
+- [Leadership Communication](#./certificados/doc.pdf)
 
 ## 🎓 Additional Courses
 
