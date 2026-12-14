@@ -66,4 +66,5 @@ certificados/
 ├── Letramento_Digital-Certificado_60225.pdf
 ├── UC-51903677-56be-4773-ae53-08bdeb970815.pdf
 ├── claude-code-anthropic.pdf
+├── doc.pdf
 └── README.md
