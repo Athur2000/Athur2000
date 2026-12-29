@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?color=00F7FF&size=25&center=true&vCenter=true&width=600&lines=Software+Engineering+Student;Learning+C+%26+PHP+%26+cybersecurity;Future+Software+Engineer;Always+learning+new+things" />
+  <img src="https://readme-typing-svg.herokuapp.com/?color=00F7FF&size=25&center=true&vCenter=true&width=600&lines=Software+Engineering+Student;Learning+C+%26+%26+cybersecurity;Future+Software+Engineer;Always+learning+new+things" />
 </p>
 
 ---
