@@ -13,6 +13,7 @@
 <p>
   💻 Software Engineering student<br>
   🧠 Passionate about logic, programming and problem solving<br>
+  🛡️ Cybersecurity student 
   ⚙️ Currently studying C, algorithms and data structures<br>
   🐘 Experience with PHP and backend development<br>
   🎯 Aspiring Software Engineer<br>
